@@ -171,3 +171,57 @@ footer {
   text-transform: uppercase;
   color: var(--text-muted);
 }
+
+/* Список покупок (ЛР7) */
+select {
+  font: inherit;
+  padding: 0.45rem 0.6rem;
+  border: 2px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+}
+
+.shopping-list {
+  list-style: none;
+  margin-top: 1rem;
+}
+
+.shopping-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  border: 2px solid var(--border);
+  border-left: 6px solid var(--accent);
+  background: var(--bg);
+  padding: 0.5rem 0.7rem;
+  margin-bottom: 0.6rem;
+}
+
+.shopping-item .item-name {
+  flex: 1 1 12rem;
+}
+
+.shopping-item .badge {
+  border: 1px solid var(--border);
+  padding: 0 0.4rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+}
+
+.shopping-item.priority-high {
+  border-left-color: #cf222e;
+}
+
+.shopping-item.priority-medium {
+  border-left-color: #9a6700;
+}
+
+.shopping-item.priority-low {
+  border-left-color: #1a7f37;
+}
+
+.shopping-item.purchased .item-name {
+  text-decoration: line-through;
+  color: var(--text-muted);
+}

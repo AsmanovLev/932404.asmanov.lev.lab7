@@ -1,7 +1,7 @@
 {
-  "name": "Генератор UUID",
-  "short_name": "UUID",
-  "description": "Генератор UUID: Node.js, Express, PWA (вариант 17)",
+  "name": "Список покупок",
+  "short_name": "Покупки",
+  "description": "Список покупок: Node.js, Express, SQLite (вариант 17)",
   "lang": "ru",
   "start_url": "/",
   "scope": "/",
@@ -9,7 +9,15 @@
   "background_color": "#ffffff",
   "theme_color": "#0b7d7d",
   "icons": [
-    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
   ]
 }

@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Генератор UUID — ЛР6</title>
+    <title>Список покупок — ЛР7</title>
     <meta name="theme-color" content="#0b7d7d" />
     <link rel="manifest" href="/manifest.json" />
     <link rel="icon" href="/icon-192.png" />
@@ -12,28 +12,47 @@
   <body>
     <div class="page">
       <header class="chunky-bar">
-        <h1 class="site-title">Генератор UUID</h1>
+        <h1 class="site-title">Список покупок</h1>
         <nav class="nav" aria-label="Разделы">
-          <a href="/">Генератор</a>
+          <a href="/">Список</a>
           <a href="/about">О проекте</a>
         </nav>
       </header>
 
       <main>
-        <section class="card" aria-labelledby="form-title">
-          <h2 class="section-title" id="form-title">Сколько UUID сгенерировать</h2>
-          <div class="row">
-            <label for="count">Число от 1 до 10</label>
-            <input id="count" type="number" min="1" max="10" value="3" />
-            <button class="btn" id="generate" type="button">Сгенерировать</button>
-          </div>
+        <section class="card" aria-labelledby="add-title">
+          <h2 class="section-title" id="add-title">Новая покупка</h2>
+          <form class="row" id="add-form">
+            <label for="item-name">Название</label>
+            <input id="item-name" type="text" placeholder="Молоко" maxlength="100" />
+            <label for="priority">Приоритет</label>
+            <select id="priority">
+              <option value="HIGH">HIGH</option>
+              <option value="MEDIUM" selected>MEDIUM</option>
+              <option value="LOW">LOW</option>
+            </select>
+            <button class="btn" type="submit">Добавить</button>
+          </form>
           <p class="muted" id="status" role="status"></p>
-          <ul class="uuid-list" id="result"></ul>
+        </section>
+
+        <section class="card" aria-labelledby="list-title">
+          <h2 class="section-title" id="list-title">Покупки</h2>
+          <div class="row">
+            <label for="filter">Фильтр</label>
+            <select id="filter">
+              <option value="">Все</option>
+              <option value="HIGH">HIGH</option>
+              <option value="MEDIUM">MEDIUM</option>
+              <option value="LOW">LOW</option>
+            </select>
+          </div>
+          <ul class="shopping-list" id="list"></ul>
         </section>
       </main>
 
       <footer>
-        <p>© 2026 Лев Асманов · вариант 17 · Node.js + Express + PWA</p>
+        <p>© 2026 Лев Асманов · вариант 17 · Node.js + Express + SQLite</p>
       </footer>
     </div>
 
