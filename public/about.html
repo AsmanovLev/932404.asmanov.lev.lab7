@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>О проекте — Генератор UUID</title>
+    <meta name="theme-color" content="#0b7d7d" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="icon" href="/icon-192.png" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="chunky-bar">
+        <h1 class="site-title">О проекте</h1>
+        <nav class="nav" aria-label="Разделы">
+          <a href="/">Генератор</a>
+          <a href="/about">О проекте</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="card">
+          <h2 class="section-title">Что это</h2>
+          <p>
+            Учебный мини-сервер на Node.js и Express: отдаёт статические файлы, считает UUID по запросу
+            и работает как PWA в офлайн-режиме.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2 class="section-title">Маршруты</h2>
+          <ul>
+            <li><code>GET /</code> — страница генератора</li>
+            <li><code>GET /about</code> — эта страница</li>
+            <li><code>GET /api/uuid?count=5</code> — JSON <code>{ count, uuids }</code>, count от 1 до 10</li>
+          </ul>
+          <p class="muted">При неверном count сервер отвечает 400 и <code>{ error }</code>.</p>
+        </section>
+
+        <section class="card">
+          <h2 class="section-title">Автор</h2>
+          <p>Лев Асманов, группа 932404, ИПМКН ТГУ. Вариант 17.</p>
+        </section>
+      </main>
+
+      <footer>
+        <p>© 2026 Лев Асманов · вариант 17</p>
+      </footer>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
